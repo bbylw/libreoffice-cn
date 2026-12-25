@@ -31,6 +31,7 @@ const learnMore = [
   { label: 'TDF Wiki 构建说明', href: 'https://wiki.documentfoundation.org/Development/How_to_build' },
   { label: 'API 文档 api.libreoffice.org', href: 'https://api.libreoffice.org/' },
   { label: '模块文档索引 docs.libreoffice.org', href: 'https://docs.libreoffice.org/' },
+  { label: '生成式 AI 使用政策', href: 'https://wiki.documentfoundation.org/Development/AI_policy' },
   { label: '源码仓库 LibreOffice/core', href: 'https://github.com/LibreOffice/core' },
 ]
 

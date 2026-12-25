@@ -32,7 +32,7 @@ export function SiteHeader() {
         <Link
           to="/"
           className="flex shrink-0 items-center"
-          aria-label="LibreOffice 中文站首页"
+          aria-label="LibreOffice 首页"
           onClick={() => setOpen(false)}
         >
           <BrandLogo height={22} />

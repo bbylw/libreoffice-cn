@@ -16,7 +16,7 @@ import { seo } from '~/utils/seo'
 export const Route = createFileRoute('/')({
   head: () => ({
     meta: seo({
-      title: 'LibreOffice 中文站 | 免费开源办公套件',
+      title: 'LibreOffice 免费开源办公套件',
       description:
         'LibreOffice 是一套开源办公套件，兼容绝大多数文档格式与标准。这里整理六款应用的介绍、官方下载入口、代码结构速览与社区参与方式。',
     }),
@@ -310,7 +310,7 @@ function HomePage() {
             </div>
             <Reveal delay={0.2}>
               <a
-                href="https://zh-cn.libreoffice.org/download/release-notes/"
+                href="https://www.libreoffice.org/release-notes/"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="mt-8 inline-flex items-center gap-2 text-sm text-ink-2 transition-colors hover:text-brand-ink dark:hover:text-brand"
@@ -331,7 +331,7 @@ function HomePage() {
                 下载当前稳定版
               </h2>
               <p className="mt-3 max-w-[44ch] text-[15px] text-ink-2">
-                本站不写死任何版本号。LibreOffice 按固定节奏发布新版本，安装包统一到官方页面获取，由官方维护为当前稳定版。
+                本站不写死任何版本号。LibreOffice 的版本号按年份与月份编排，安装包统一到官方页面获取，由官方维护为当前稳定版。
               </p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <ButtonLink to="/download" variant="secondary">

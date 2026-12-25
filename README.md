@@ -26,6 +26,11 @@ LibreOffice 代码结构速览。
 它避开了我们脚本 API 中种种任意的限制，而且一般来说要简单直观得多——
 前提是你是一名还算胜任的 C++ 程序员。
 
+## AI 政策
+
+向 LibreOffice 贡献内容时使用生成式 AI 的规则，见
+[TDF wiki 上的 AI 政策](https://wiki.documentfoundation.org/Development/AI_policy)。
+
 ## 构建链与运行时基线
 
 C++ 基线为 C++23。可用特性受最低编译器版本所约束。

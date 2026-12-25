@@ -12,7 +12,7 @@ export interface ModuleGroup {
 
 const repo = 'https://github.com/LibreOffice/core/tree/master'
 
-/** 模块说明取自 LibreOffice/core 的 README, 中文转述。 */
+/** 模块说明取自 LibreOffice/core README, 转述为站内文案。 */
 export const moduleGroups: ModuleGroup[] = [
   {
     title: '核心基础设施',

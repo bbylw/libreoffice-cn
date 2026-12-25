@@ -10,8 +10,8 @@ export const requirements: RequirementCard[] = [
   {
     id: 'windows',
     name: 'Windows',
-    value: 'Windows 10',
-    note: '构建环境需要 wsl-as-helper 配合 Visual Studio 2022。',
+    value: 'Windows 10 与 11',
+    note: '运行支持 Windows 10、11 与 Server 2012 至 2022；构建环境需要 wsl-as-helper 配合 Visual Studio 2022。',
   },
   {
     id: 'macos',
@@ -23,7 +23,7 @@ export const requirements: RequirementCard[] = [
     id: 'linux',
     name: 'Linux',
     value: 'RHEL 9 / CentOS 9',
-    note: '编译器基线为 GCC 13, 或 Clang 18 配合 libstdc++ 11。',
+    note: '运行需要内核 4.18 起、glibc 2.27 起，TDF 构建面向 x86-64-v2 处理器；编译基线为 GCC 13, 或 Clang 18 配合 libstdc++ 11。',
   },
   {
     id: 'toolchain',
@@ -40,12 +40,13 @@ export const requirements: RequirementCard[] = [
   {
     id: 'wasm',
     name: 'WebAssembly',
-    value: 'Emscripten · Qt 5.15',
+    value: 'Emscripten 1.39.8 · Qt 5.15',
     note: '运行时需要支持 SharedMemory 的浏览器，即线程与原子操作均可用的浏览器。',
   },
 ]
 
 export const buildEnvLinks = [
+  { label: '官方系统要求', href: 'https://www.libreoffice.org/system-requirements/' },
   { label: '按平台构建 LibreOffice', href: 'https://wiki.documentfoundation.org/Development/How_to_build' },
   { label: 'LODE 开发环境脚本', href: 'https://wiki.documentfoundation.org/Development/lode' },
   { label: 'Java 依赖模块清单', href: 'https://wiki.documentfoundation.org/Development/Java' },

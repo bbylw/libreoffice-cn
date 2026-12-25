@@ -23,14 +23,15 @@ export interface PlatformEntry extends DownloadEntry {
 }
 
 /**
- * 站内所有“免费下载”类主按钮的统一出口：用户指定的官方下载页。
+ * 站内所有“免费下载”类主按钮的统一出口：官方下载页（简体中文）。
  * 单独成常量，避免与平台入口数组产生隐式耦合，重排数组也不会漂移。
  */
-export const primaryDownloadUrl = 'https://zh-tw.libreoffice.org/下載/'
+export const primaryDownloadUrl = 'https://zh-cn.libreoffice.org/download/'
 
 /**
- * 平台版本入口。点击统一跳官方下载页：官方页面会识别访问者系统并给出
- * 对应架构的安装包与语言包，站内不复制下载文件，也不写死版本号。
+ * 平台版本入口，与官方下载页给出的选项保持一致：Windows 两种架构、
+ * macOS 两种架构、Linux 两种包格式。点击统一跳官方下载页：官方页面会
+ * 识别访问者系统并给出对应安装包与语言包，站内不复制下载文件，也不写死版本号。
  */
 export const platformEntries: PlatformEntry[] = [
   {
@@ -62,16 +63,16 @@ export const platformEntries: PlatformEntry[] = [
     platform: 'macos',
   },
   {
-    id: 'linux-x64',
-    label: 'Linux (x86-64)',
-    note: 'DEB、RPM 与 tar.gz 压缩包，按发行版选择。',
+    id: 'linux-deb',
+    label: 'Linux (DEB)',
+    note: 'Debian、Ubuntu 及其衍生发行版。',
     href: primaryDownloadUrl,
     platform: 'linux',
   },
   {
-    id: 'linux-arm64',
-    label: 'Linux (ARM64)',
-    note: '树莓派等 ARM 开发板与 ARM 服务器。',
+    id: 'linux-rpm',
+    label: 'Linux (RPM)',
+    note: 'Fedora、RHEL、openSUSE 等发行版。',
     href: primaryDownloadUrl,
     platform: 'linux',
   },
@@ -100,29 +101,29 @@ export type FormatLabel =
   | 'LibreOffice Online'
 
 /**
- * 其他安装格式与安装方式，全部指向官方说明页。
+ * 其他安装格式与安装方式，全部指向官方说明页的对应小节。
  * 只保留日常使用会用到的四种：源代码与开发测试版走开发者指南，不在下载页堆入口。
  */
 export const formatLinks: { label: FormatLabel; note: string; href: string }[] = [
   {
     label: 'Flatpak',
     note: '沙箱安装，适合不想动系统包管理器的人。',
-    href: 'https://zh-cn.libreoffice.org/download/flatpak/',
+    href: 'https://www.libreoffice.org/download-other/#flatpak',
   },
   {
     label: 'Snap',
     note: '同样由官方维护的 Snap 包。',
-    href: 'https://zh-cn.libreoffice.org/download/snap/',
+    href: 'https://www.libreoffice.org/download-other/#snap',
   },
   {
     label: 'Android 与 iOS',
     note: '移动设备上的 Viewer 与编辑能力说明。',
-    href: 'https://zh-cn.libreoffice.org/download/android-and-ios/',
+    href: 'https://www.libreoffice.org/download-other/#android-ios',
   },
   {
     label: 'LibreOffice Online',
     note: '浏览器里直接打开与编辑文档。',
-    href: 'https://zh-cn.libreoffice.org/download/libreoffice-online/',
+    href: 'https://www.libreoffice.org/download-other/#libreoffice-online',
   },
 ]
 
@@ -130,7 +131,7 @@ export const formatLinks: { label: FormatLabel; note: string; href: string }[] =
 export const downloadNotes = [
   {
     title: '版本号不写死',
-    body: 'LibreOffice 按固定节奏发布新版本。本站不固定任何版本号，安装包请到官方页面获取，保证拿到的是当前稳定版。',
+    body: 'LibreOffice 的版本号按年份与月份编排，例如 26.8 是 2026 年 8 月的主版本，其后是常规维护更新。站点不固定任何版本号，安装包请到官方页面获取，保证拿到的是当前稳定版。',
   },
   {
     title: '语言包单独下载',
@@ -150,7 +151,7 @@ export const downloadFacts = [
   },
   {
     title: '系统要求',
-    body: 'Windows 10 起、macOS 11 起、RHEL 或 CentOS 9 及相当系统可运行。',
+    body: '运行需要 Windows 10 或 11、macOS 11 起，Linux 需要内核 4.18 起。',
   },
   {
     title: '语言自由切换',

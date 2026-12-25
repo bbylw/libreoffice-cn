@@ -9,10 +9,10 @@ export const seo = ({
 }) => [
   { title },
   { name: 'description', content: description },
-  { name: 'keywords', content: 'LibreOffice, 开源办公软件，免费办公套件，Writer, Calc, Impress, 中文' },
+  { name: 'keywords', content: 'LibreOffice, 开源办公软件，免费办公套件，Writer, Calc, Impress' },
   { property: 'og:type', content: 'website' },
   { property: 'og:locale', content: 'zh_CN' },
-  { property: 'og:site_name', content: 'LibreOffice 中文站' },
+  { property: 'og:site_name', content: 'LibreOffice' },
   { property: 'og:title', content: title },
   { property: 'og:description', content: description },
   { property: 'og:image', content: image },

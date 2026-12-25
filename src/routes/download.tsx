@@ -54,13 +54,13 @@ const helpLinks = [
   {
     label: '扩展与模板市场',
     note: '为各模块补充模板与功能扩展。',
-    href: 'https://zh-cn.libreoffice.org/discover/templates-and-extensions/',
+    href: 'https://www.libreoffice.org/discover/templates-and-extensions/',
     icon: PuzzlePieceIcon,
   },
   {
     label: '发行注记',
     note: '当前版本带来的功能与修复清单。',
-    href: 'https://zh-cn.libreoffice.org/download/release-notes/',
+    href: 'https://www.libreoffice.org/release-notes/',
     icon: NotePencilIcon,
   },
   {
@@ -92,8 +92,8 @@ function DownloadPage() {
           </Reveal>
           <Reveal mode="mount" delay={0.12}>
             <p className="mt-5 max-w-[56ch] text-base text-ink-2 md:text-[17px]">
-              LibreOffice 按固定节奏发布新版本，写死的版本号很快就会过期。
-              本站不固定任何版本，安装包请到官方页面获取，由官方维护为当前稳定版。
+              LibreOffice 的版本号按年份与月份编排，每半年一个主版本，其间是维护更新。
+              站点不固定任何版本，安装包请到官方页面获取，由官方维护为当前稳定版。
             </p>
           </Reveal>
           <Reveal mode="mount" delay={0.18}>
